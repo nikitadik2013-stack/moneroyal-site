@@ -10,15 +10,16 @@
   *{box-sizing:border-box}
   body{margin:0;background:var(--bg);color:var(--fg);font:17px/1.6 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif}
   .wrap{max-width:860px;margin:0 auto;padding:0 22px}
-  header{padding:72px 0 40px;border-bottom:1px solid #26262a}
+  header{padding:60px 0 34px}
   .brand{color:var(--gold);letter-spacing:.18em;text-transform:uppercase;font-size:13px;font-weight:600}
   h1{font-size:42px;line-height:1.15;margin:14px 0 16px;font-weight:700}
   h2{font-size:24px;margin:0 0 14px}
   p{margin:0 0 14px}
   .muted{color:var(--muted)}
   section{padding:44px 0;border-bottom:1px solid #26262a}
-  .stats{display:flex;flex-wrap:wrap;gap:14px;margin-top:26px}
-  .stat{background:var(--card);border-radius:12px;padding:16px 20px;min-width:170px}
+  .stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:14px;margin-top:26px}
+  .pic svg{display:block;width:100%;height:auto;aspect-ratio:1440/590;min-height:240px;max-height:520px}
+  .stat{background:var(--card);border-radius:12px;padding:16px 20px}
   .stat b{display:block;font-size:26px;color:var(--gold)}
   .steps{counter-reset:s;list-style:none;padding:0;margin:0}
   .steps li{counter-increment:s;padding:10px 0 10px 44px;position:relative}
@@ -38,10 +39,22 @@
   <p class="muted">Royal Mone (<a href="https://www.tiktok.com/@moneroyal" rel="noopener">@moneroyal</a>) is a luxury lifestyle page on TikTok: mansions, supercars and night city edits. We feature independent artists' music as the sound of our videos, and you always see the video before anything is posted.</p>
   <div class="stats">
     <div class="stat"><b>31.6K</b>followers on @moneroyal</div>
+    <div class="stat"><b>24.4M</b>views in the 12 months to December 11, 2026</div>
     <div class="stat"><b>4.1M</b>views on our top music promo, a free one we did</div>
     <div class="stat"><b>Free</b>preview before you pay</div>
   </div>
 </div></header>
+<div class="pic"><svg viewBox="0 110 1440 590" preserveAspectRatio="xMidYMax slice" role="img" aria-label="Drawing of a modern villa with a pool">
+<defs><linearGradient id="s" x1="0" y1="0" x2="0" y2="1"><stop offset=".3" stop-color="#0e0e10"/><stop offset="1" stop-color="#4a3a22"/></linearGradient><linearGradient id="w" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3a2d1a"/><stop offset="1" stop-color="#0b0a08"/></linearGradient></defs>
+<rect width="1440" height="700" fill="url(#s)"/><circle cx="420" cy="215" r="38" fill="#e9cf94"/>
+<path d="M0 430C180 340 330 390 480 350S820 300 1010 350s290-10 430 30v170H0z" fill="#241d14"/>
+<rect x="330" y="440" width="800" height="100" fill="#5b4a2f"/><rect x="380" y="452" width="700" height="88" fill="#f3c873"/><path d="M500 452h8v88h-8zM640 452h8v88h-8zM780 452h8v88h-8zM920 452h8v88h-8z" fill="#5b4a2f"/>
+<rect x="430" y="510" width="60" height="30" fill="#5b4a2f"/><rect x="690" y="500" width="70" height="40" rx="6" fill="#5b4a2f"/>
+<rect x="560" y="306" width="420" height="134" fill="#d9cbb0"/><rect x="596" y="318" width="372" height="122" fill="#f3c873"/><rect x="596" y="318" width="5" height="122" fill="#5b4a2f"/><rect x="658" y="318" width="5" height="122" fill="#5b4a2f"/><rect x="720" y="318" width="5" height="122" fill="#5b4a2f"/><rect x="782" y="318" width="5" height="122" fill="#5b4a2f"/><rect x="844" y="318" width="5" height="122" fill="#5b4a2f"/><rect x="906" y="318" width="5" height="122" fill="#5b4a2f"/>
+<path d="M530 288h500v20H530z" fill="#d9cbb0"/><path d="M530 308h500v7H530z" fill="#5b4a2f"/>
+<path d="M290 424h880v20H290z" fill="#d9cbb0"/><path d="M290 444h880v8H290z" fill="#5b4a2f"/><rect x="1080" y="452" width="50" height="88" fill="#d9cbb0"/><rect x="330" y="452" width="50" height="88" fill="#d9cbb0"/>
+<path d="M0 540h1440v18H0z" fill="#d9cbb0"/><rect y="556" width="1440" height="144" fill="url(#w)"/><rect x="520" y="560" width="250" height="6" rx="3" fill="#f3c873" opacity="0.75"/><rect x="600" y="582" width="330" height="6" rx="3" fill="#f3c873" opacity="0.55"/><rect x="560" y="606" width="190" height="6" rx="3" fill="#f3c873" opacity="0.45"/><rect x="800" y="612" width="150" height="6" rx="3" fill="#f3c873" opacity="0.4"/><rect x="640" y="634" width="240" height="6" rx="3" fill="#f3c873" opacity="0.3"/><rect x="980" y="570" width="130" height="6" rx="3" fill="#f3c873" opacity="0.4"/><rect x="930" y="640" width="120" height="6" rx="3" fill="#f3c873" opacity="0.22"/>
+<g transform="translate(230 546) scale(1.25)" fill="#0b0a08"><path d="M-5 0C-3-70 4-130 16-190l9 2C16-130 9-70 9 0z"/><path d="M20-188c-40-34-86-28-112 6 40-12 74-10 112-6zM20-188c-22-46-64-62-100-46 40 6 70 22 100 46zM20-188c12-48 52-70 92-56-40 8-66 28-92 56zM20-188c44-28 88-16 108 20-38-18-70-22-108-20zM20-188c30 0 58 30 58 74-16-34-34-54-58-74zM20-188c-30 6-52 36-48 80 10-36 24-58 48-80z"/></g><g transform="translate(1245 546) scale(1.5)" fill="#0b0a08"><path d="M-5 0C-3-70 4-130 16-190l9 2C16-130 9-70 9 0z"/><path d="M20-188c-40-34-86-28-112 6 40-12 74-10 112-6zM20-188c-22-46-64-62-100-46 40 6 70 22 100 46zM20-188c12-48 52-70 92-56-40 8-66 28-92 56zM20-188c44-28 88-16 108 20-38-18-70-22-108-20zM20-188c30 0 58 30 58 74-16-34-34-54-58-74zM20-188c-30 6-52 36-48 80 10-36 24-58 48-80z"/></g><g transform="translate(1345 548) scale(1.05)" fill="#0b0a08"><path d="M-5 0C-3-70 4-130 16-190l9 2C16-130 9-70 9 0z"/><path d="M20-188c-40-34-86-28-112 6 40-12 74-10 112-6zM20-188c-22-46-64-62-100-46 40 6 70 22 100 46zM20-188c12-48 52-70 92-56-40 8-66 28-92 56zM20-188c44-28 88-16 108 20-38-18-70-22-108-20zM20-188c30 0 58 30 58 74-16-34-34-54-58-74zM20-188c-30 6-52 36-48 80 10-36 24-58 48-80z"/></g></svg></div>
 
 <section><div class="wrap">
   <h2>How it works</h2>
